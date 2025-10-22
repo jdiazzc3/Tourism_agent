@@ -1,0 +1,17 @@
+# Configuración para ADK (Agent Development Kit)
+
+# Variables de entorno necesarias
+GOOGLE_API_KEY=your_google_api_key_here
+GOOGLE_PLACES_API_KEY=your_google_places_api_key_here
+
+# Configuración del agente
+AGENT_MODEL=gemini-2.0-flash-exp
+AGENT_NAME=cali_aventuras_agent
+
+# Configuración de la base de datos vectorial
+VECTOR_DB_PATH=./vector_db
+CHROMA_COLLECTION_NAME=tourism_data
+
+# Configuración de herramientas
+ENABLE_PLACES_VERIFICATION=true
+ENABLE_TOURISM_SEARCH=true

@@ -1,23 +1,81 @@
-# Byte-compiled / optimized / compiled files
+# Environment variables
+.env
+
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
 *.pyc
 *.pyd
 *.pyo
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 .pytest_cache/
 
-# OS-specific files
-.DS_Store
-Thumbs.db
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
 
-# Editor-specific files
+# Vector database
+vector_db/
+*.index
+*.faiss
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+.spyderproject
+.spyproject
 *.sublime-project
 *.sublime-workspace
 
-# Virtual environment
-venv/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
 env/
 .venv/
 

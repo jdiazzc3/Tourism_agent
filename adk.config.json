@@ -1,0 +1,37 @@
+{
+  "agent": {
+    "name": "cali_aventuras_agent",
+    "description": "Agente experto en turismo de Cali con verificación en tiempo real",
+    "model": "gemini-2.0-flash-exp",
+    "entry_point": "agent.py:root_agent"
+  },
+  "environment": {
+    "required_env_vars": [
+      "GOOGLE_API_KEY"
+    ],
+    "optional_env_vars": [
+      "GOOGLE_PLACES_API_KEY"
+    ]
+  },
+  "tools": {
+    "verify_location_status": {
+      "description": "Verifica lugares en tiempo real con Google Places",
+      "enabled": true
+    },
+    "search_tourism_info": {
+      "description": "Busca información en la base de datos turística",
+      "enabled": true
+    }
+  },
+  "data": {
+    "vector_db_path": "./vector_db",
+    "documents_path": "./",
+    "supported_formats": ["pdf", "txt"]
+  },
+  "settings": {
+    "auto_process_data": true,
+    "enable_real_time_verification": true,
+    "default_language": "es",
+    "fallback_language": "en"
+  }
+}
